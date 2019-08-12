@@ -1,3 +1,3 @@
 # NoxuNote
 ## Table des matières
-* Accéder à la base de données
+* [Liste des channels de l'IPC](https://github.com/leorolland/NoxuNote/wiki/IPC-channels)
