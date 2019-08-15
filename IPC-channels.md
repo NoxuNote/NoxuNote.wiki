@@ -1,7 +1,7 @@
 ## Couleurs
 | channel | params | output |
 | ------------- | ------------- | ------------- |
-| db_getColors | | `Object[]` |
+| db_getColors | | `string[]` |
 
 ## Dactylo
 | channel | params | output |
