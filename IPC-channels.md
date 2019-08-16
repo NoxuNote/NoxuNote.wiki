@@ -6,9 +6,9 @@
 ## Dactylo
 | channel | params | output |
 | ------------- | ------------- | ------------- |
-| db_getAssocList| | `{input: "string", output: "string"}[]` |
-| db_removeAssoc| | `{input: "string", output: "string"}[]` |
-| db_addAssoc| | `{input: "string", output: "string"}[]` |
+| db_getAssocList | `{input: "string", output: "string"}[]` | {input: string, output: string}[] |
+| db_removeAssoc | `{input: "string", output: "string"}[]` | {input: string, output: string}[] |
+| db_addAssoc | `{input: "string", output: "string"}[]` | {input: string, output: string}[] |
 
  ## Notes
 | channel | params | output |
